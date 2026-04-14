@@ -13,20 +13,22 @@ public:
 	AIsland();
 
 protected:
-	UPROPERTY(VisibleAnywhere)
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Properties")
 	USceneComponent* SceneRoot;
-	UPROPERTY(VisibleAnywhere)
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Properties")
 	UStaticMeshComponent* StaticMeshComp;
 	
 	FVector StartLocation;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Properties")
 	float RunningTime = 0.0f;
     
-	UPROPERTY(EditAnywhere, Category="Island|Move")
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Move")
 	float MoveSpeed = 1.0f;
-	UPROPERTY(EditAnywhere, Category="Island|Move")
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Move")
 	float MaxRange = 200.0f;
-
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Move")
 	FVector MoveDirection;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Island|Move")
 	float RotationSpeed;
 	
 	FTimerHandle MoveTimerHandle;
